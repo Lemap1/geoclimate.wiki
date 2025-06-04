@@ -12,7 +12,7 @@
   ```
 
 - If Java is not installed or the version is not good, download it here:  
-  [https://adoptium.net/](https://adoptium.net/)
+  [https://www.oracle.com/fr/java/technologies/javase/jdk11-archive-downloads.html](https://www.oracle.com/fr/java/technologies/javase/jdk11-archive-downloads.html)
 
 
 ---
