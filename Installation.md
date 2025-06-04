@@ -1,9 +1,7 @@
 
-# Mise en place de l’environnement de travail
+# Setting Up the Working Environment
 
-## Étapes
-
-### 1. Préparation de l'environnement Java (version > 11)
+## 1. Préparation de l'environnement Java (version > 11)
 
 - Open a terminal and check your java version :
 
@@ -19,21 +17,21 @@
 
 ---
 
-### 2. Setting Up the Groovy Environment
+## 2. Setting Up the Groovy Environment
 
 - Download and install Groovy:  
   [https://groovy-lang.org/install.html](https://groovy-lang.org/install.html)
 
 ---
 
-### 3. Download and Install DBeaver
+## 3. Download and Install DBeaver
 
 - Download DBeaver here: 
   [https://dbeaver.io/](https://dbeaver.io/)
 
 ---
 
-### 4. Download and Install QGIS
+## 4. Download and Install QGIS
 
 - Download QGIS here: 
   [https://qgis.org/en/site/forusers/download.html](https://qgis.org/en/site/forusers/download.html)
