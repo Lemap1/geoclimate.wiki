@@ -11,7 +11,7 @@
   javac -version
   ```
 
-- If Java is not installed or the version is too old, download it here:  
+- If Java is not installed or the version is not good, download it here:  
   [https://adoptium.net/](https://adoptium.net/)
 
 
