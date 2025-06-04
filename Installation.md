@@ -1,7 +1,7 @@
 
 # Setting Up the Working Environment
 
-## 1. Setting Up the Java Environment (version > 11)
+## 1. Setting Up the Java Environment (version 11)
 
 - Open a terminal and check your java version :
 
@@ -11,9 +11,32 @@
   javac -version
   ```
 
-- If Java is not installed or the version is too old, download it here:  
-  [https://adoptium.net/](https://adoptium.net/)
+- If Java is not installed or the version is not good, download it here:  
+  [https://www.oracle.com/fr/java/technologies/javase/jdk11-archive-downloads.html](https://www.oracle.com/fr/java/technologies/javase/jdk11-archive-downloads.html)
 
+
+---
+
+## 2. Setting Up the Groovy Environment
+
+- Download and install Groovy:  
+  [https://groovy-lang.org/install.html](https://groovy-lang.org/install.html)
+
+---
+
+## 3. Download and Install DBeaver
+
+- Download DBeaver here:
+  [https://dbeaver.io/](https://dbeaver.io/)
+
+---
+
+## 4. Download and Install QGIS
+
+- Download QGIS here:
+  [https://qgis.org/en/site/forusers/download.html](https://qgis.org/en/site/forusers/download.html)
+
+---
 
 # Download and Run GeoClimate
 
@@ -27,33 +50,3 @@
   ```bash
   java -jar Geoclimate.jar -h
   ```
-
-
----
-
-# Optional installations
-
-## 2. Setting Up the Groovy Environment
-- To access the groovy console, you may download and install grovy :
-  [https://groovy-lang.org/install.html](https://groovy-lang.org/install.html)
-
----
-
-## 3. Download and Install DBeaver
-
-- To visualise the generated database tables, you may download DBeaver here: 
-  [https://dbeaver.io/](https://dbeaver.io/)
-
-More information on how and why use DBeaver [here](With-Dbeaver.md)
-
----
-
-## 4. Download and Install QGIS
-
-- To visualise the processed data, you can download QGIS here: 
-  [https://qgis.org/en/site/forusers/download.html](https://qgis.org/en/site/forusers/download.html)
-
-More information on how and why use QGis [here](With-QGIS.md)
-
----
-
