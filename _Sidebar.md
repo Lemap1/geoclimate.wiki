@@ -8,7 +8,7 @@
 
 ## [[Processing steps]]
 
-## Show
+## Show Data
 * [[With QGIS]]
 * [[With Dbeaver]]
 
