@@ -1,7 +1,7 @@
 
 # Setting Up the Working Environment
 
-## 1. Setting Up the Java Environment (version > 11)
+## 1. Setting Up the Java Environment (version 11)
 
 - Open a terminal and check your java version :
 
