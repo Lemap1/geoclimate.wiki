@@ -8,6 +8,10 @@
 
 ## [[Processing steps]]
 
+## Show
+* [[With QGIS]]
+* [[With Dbeaver]]
+
 ## Data
 * [[Input data]]
   * [[Zone layer]]
